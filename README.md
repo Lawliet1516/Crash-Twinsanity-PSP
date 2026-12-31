@@ -26,7 +26,7 @@ Um port do **Crash Twinsanity** para o PSP. O código do jogo, reescrito em C++ 
 processador do PSP e desenha com a placa de vídeo dele. Não é um emulador de PS2: fases, músicas e modelos são lidos do
 seu disco enquanto você joga. Os menus e as dicas podem ficar em português, inglês ou espanhol.
 
-O projeto parte do Crash Twinsanity Beyond, a versão para Android. O código do port não é público: aqui ficam o jogo para baixar,
+O projeto parte do Crash Twinsanity Beyond que é um projeto de port Android ainda não lançado do Crash Twinsanity feito pelo Lawliet. O código do port não é público ainda por causa da beta mas aqui ficam o jogo para baixar,
 as novidades e os relatos de defeito.
 
 <table>
